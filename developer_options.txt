@@ -12,5 +12,4 @@ shell/ymmgs/,noupdate,nonar
 developer_options.txt,noupdate,nonar
 md5buildignore.txt,noupdate,nonar
 readme.md,noupdate,nonar
-
-
+CLAUDE.md,noupdate,nonar

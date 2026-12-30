@@ -30,6 +30,10 @@ https://earlduant.blog.fc2.com/blog-entry-918.html
 https://github.com/ukatech/satoriya-shiori
 
 
+●AIの利用
+本作の制作にはAI（Claude）を使用しています。
+
+
 ●作者情報・連絡先
 ○作者: ろすえん (lost_nd_xxx)
 https://lnx.flop.jp/form/postmail.html
