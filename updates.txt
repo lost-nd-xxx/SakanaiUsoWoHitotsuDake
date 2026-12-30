@@ -11,7 +11,7 @@ file,ghost/master/dic_randomtalk.txte7bd93d3fbc6548ffcea1f58ac6f863bsize=14627
 file,ghost/master/dic_scene.txt4a0288244deabef4c2f3b3f6940f21b4size=5214date=2025-04-25T23:25:01
 file,ghost/master/replace_after.txtebb3f5bc04672abb46a920315f0cef0asize=517date=2025-05-19T23:23:13
 file,ghost/master/satori.dll0ed0e7ae9616e4a2dbd15c89ff7a560csize=991232date=2025-03-02T00:00:00
-file,ghost/master/satori_bootconf.txte8eaa119ef34216622d9335997e5ec6csize=111date=2025-05-26T07:28:55
+file,ghost/master/satori_bootconf.txt1ce4e73484fd7df9ed5c3787eb07bf10size=107date=2025-05-26T07:28:55
 file,ghost/master/satori_conf.txt9e0bb5af60336e07210d77c3f72456fbsize=1023date=2025-05-20T00:40:16
 file,ghost/master/uso.icod47e02530dc8cc489f8b174885bdc414size=318date=2025-05-19T23:20:09
 file,shell/master/atari.png0850e56ae20c3275ee4025992e9929f3size=11268date=2025-04-21T02:10:12
