@@ -1,8 +1,8 @@
 charset,UTF-8
 file,install.txtfd028a237882916c6bf8c1c4d9ef07b8size=108date=2025-05-19T23:26:11
-file,readme.txt4d7d45d8eef92b4967c49ad74b600509size=1188date=2025-05-20T01:03:50
+file,readme.txt7b6c86fb7ad8db59ba6f187aa92c3771size=1321date=2027-01-01T21:38:18
 file,thumbnail.pnga3c046d25011889d7bf277f1f2bc5c45size=12597date=2025-04-19T00:11:11
-file,ghost/master/descript.txt267bc022b6120d0cb9d9b9212fe6f84esize=356date=2025-05-20T00:43:28
+file,ghost/master/descript.txtb212f97882de264d15a81331b49ab1a4size=498date=2027-01-01T21:38:18
 file,ghost/master/dic_boot_and_end.txt118ca082d51754435a03c2d15b22d1ffsize=9748date=2025-05-20T00:38:36
 file,ghost/master/dic_input.txt214703c586b4928db2074138aa0537c5size=647date=2025-05-26T10:22:28
 file,ghost/master/dic_menu.txt2330ee05ecbe3520d4cf9dba5c87a0b7size=3428date=2025-04-25T22:39:10
@@ -68,3 +68,4 @@ file,shell/master/surfaces1.txt101216c2844b25862356ac1c1ff1c45asize=9233date=
 file,shell/master/surfaces2.txt59be5d67407776b7c541d09b25a42c97size=12821date=2025-05-19T23:28:26
 file,shell/master/surfacetable.txt0cf195fce9d06ee60e7cb47fc3e9870fsize=1704date=2025-05-19T23:28:30
 file,shell/master/thumbnail.pnga3c046d25011889d7bf277f1f2bc5c45size=12597date=2025-04-19T00:11:11
+file,.ukagaka/descript.txtf16fc85ec2ccb66b64f0b12e883bd3e3size=371date=2027-01-01T21:38:18

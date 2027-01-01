@@ -16,3 +16,5 @@ icon,uso.ico
 homeurl,https://raw.githubusercontent.com/lost-nd-xxx/SakanaiUsoWoHitotsuDake/main/
 
 
+metainfo,https://raw.githubusercontent.com/lost-nd-xxx/SakanaiUsoWoHitotsuDake/main/.ukagaka/
+githubrepo,https://github.com/lost-nd-xxx/SakanaiUsoWoHitotsuDake

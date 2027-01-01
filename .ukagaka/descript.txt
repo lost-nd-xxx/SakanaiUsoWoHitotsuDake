@@ -1,0 +1,12 @@
+//meta info
+type,ghost
+name,咲かない嘘をひとつだけ
+uuid,AuhlaGH2GXri4TRHGCO1pg==
+sakura.name,木崎樹梨だったもの
+kero.name,今際の際の走馬灯
+has_terms,0
+craftman,ろすえん
+craftmanurl,https://lnx.flop.jp/
+homeurl,https://raw.githubusercontent.com/lost-nd-xxx/SakanaiUsoWoHitotsuDake/main/
+languages,Japanese
+tags,r15,original,violence,虐待
